@@ -22,7 +22,7 @@
 
 가장 많이 손보는 앱입니다. 둘이 할 일 목록 하나를 함께 쓰고, 한 사람이 적으면 상대의 화면과 위젯에도 보입니다. iPhone과 Android를 섞어 써도 되고 25개 언어를 지원합니다.
 
-앱은 Flutter로, 위젯은 iOS는 WidgetKit, Android는 Jetpack Glance로 따로 만들었습니다. 서버는 Supabase입니다.
+앱은 Flutter로 만들었고, 위젯은 iOS에서 WidgetKit, Android에서 Jetpack Glance로 따로 만들었습니다. 서버는 Supabase입니다.
 
 [App Store](https://apps.apple.com/kr/app/id6778444272), [Google Play](https://play.google.com/store/apps/details?id=com.twodo.twodo), [앱 소개](https://zeroonestudio.app/apps/twodo)
 
