@@ -1,6 +1,6 @@
-<a href="https://zeroonestudio.app"><img src="assets/hero.png" width="100%" alt="박주영. 앱을 만들고 운영합니다. TwoDo, 한글야구, 전세탈출 키우기, Dayary, 고철 요새 키우기, 용사들이 내 검만 찾는다, 군대 키우기, 찹쌀 용사의 화면"></a>
+<a href="https://zeroonestudio.app"><img src="assets/hero.png" width="100%" alt="박주영. 앱을 만들고 운영합니다. TwoDo, 한글야구, 전세탈출 키우기, Dayary, 고철 요새 키우기, 용사들이 내 검만 찾는다, 군대 키우기, 캣타워 오르기의 화면"></a>
 
-### 앱 13종
+### 앱 12종
 
 기획부터 개발, 출시, 운영까지 직접 합니다. Dayary는 기획을 뺀 개발과 운영을 맡고 있습니다. 아이콘을 누르면 앱 소개로 이어집니다.
 
@@ -10,7 +10,6 @@
 <a href="https://zeroonestudio.app/apps/lucky-dice"><img src="assets/lucky-dice.png" width="56" height="56" alt="럭키 다이스" title="럭키 다이스"></a>
 <a href="https://zeroonestudio.app/apps/jeonse-escape"><img src="assets/jeonse-escape.png" width="56" height="56" alt="전세탈출 키우기" title="전세탈출 키우기"></a>
 <a href="https://zeroonestudio.app/apps/regoal"><img src="assets/regoal.png" width="56" height="56" alt="골 못 넣으면 또 환생함" title="골 못 넣으면 또 환생함"></a>
-<a href="https://zeroonestudio.app/apps/mochi-heroes"><img src="assets/mochi-heroes.png" width="56" height="56" alt="찹쌀 용사" title="찹쌀 용사"></a>
 <a href="https://zeroonestudio.app/apps/my-sword"><img src="assets/my-sword.png" width="56" height="56" alt="용사들이 내 검만 찾는다" title="용사들이 내 검만 찾는다"></a>
 <a href="https://zeroonestudio.app/apps/one-small-bulb"><img src="assets/one-small-bulb.png" width="56" height="56" alt="달 전구 갈러 갑니다" title="달 전구 갈러 갑니다"></a>
 <a href="https://zeroonestudio.app/apps/scrapwalker"><img src="assets/scrapwalker.png" width="56" height="56" alt="고철 요새 키우기" title="고철 요새 키우기"></a>
